@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "UCAM Privacy Shield (Unofficial)",
+  "version": "2.0.0",
+  "description": "Locally hides the academic summary card and result chart on UIU UCAM Student Home.",
+  "action": {"default_title":"UCAM Privacy Shield", "default_popup":"popup.html"},
+  "content_scripts": [{"matches":["https://ucam.uiu.ac.bd/*StudentHome.aspx*","https://ucam.uiu.ac.bd/*studenthome.aspx*"],"js":["content.js"],"css":["privacy.css"],"run_at":"document_start"}]
+}

@@ -1,0 +1,12 @@
+/* Startup and unknown layout are fail-closed; no CGPA flash while the page parses. */
+html:not(.ucam-ps-ready):not(.ucam-ps-reveal) body,
+html.ucam-ps-lock:not(.ucam-ps-reveal) body > * {
+  display: none !important;
+}
+html.ucam-ps-lock:not(.ucam-ps-reveal) body::before {
+  content: 'UCAM Privacy Shield: Dashboard hidden until academic fields are detected. Open the extension to reveal temporarily.';
+  display: block !important; margin: 36px !important; padding: 24px !important;
+  color: #172436 !important; background: #f1f5f9 !important;
+  font: 16px/1.6 system-ui,sans-serif !important; border: 1px solid #cbd5e1 !important;
+}
+html:not(.ucam-ps-reveal) .ucam-ps-mask {display: none !important;}
